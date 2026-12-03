@@ -1,0 +1,56 @@
+{
+  "validation_tuning": {
+    "chunk_size_512": {
+      "num_samples": 40,
+      "Exact_Match": 0.0,
+      "F1_Score": 18.08,
+      "Recall@1": 25.0,
+      "Recall@3": 35.0,
+      "Recall@5": 52.5
+    },
+    "chunk_size_1024": {
+      "num_samples": 40,
+      "Exact_Match": 0.0,
+      "F1_Score": 15.18,
+      "Recall@1": 40.0,
+      "Recall@3": 55.0,
+      "Recall@5": 62.5
+    }
+  },
+  "public_test_split": {
+    "Baseline_BM25": {
+      "num_samples": 80,
+      "Exact_Match": 0.0,
+      "F1_Score": 10.18,
+      "Recall@1": 6.25,
+      "Recall@3": 20.0,
+      "Recall@5": 23.75
+    },
+    "Main_FAISS_BGE_Rerank": {
+      "num_samples": 80,
+      "Exact_Match": 0.0,
+      "F1_Score": 16.38,
+      "Recall@1": 15.0,
+      "Recall@3": 27.5,
+      "Recall@5": 35.0
+    }
+  },
+  "custom_50_course_qa": {
+    "Baseline_BM25": {
+      "num_samples": 50,
+      "Exact_Match": 0.0,
+      "F1_Score": 14.13,
+      "Recall@1": 8.0,
+      "Recall@3": 22.0,
+      "Recall@5": 30.0
+    },
+    "Main_FAISS_BGE_Rerank": {
+      "num_samples": 50,
+      "Exact_Match": 0.0,
+      "F1_Score": 19.9,
+      "Recall@1": 24.0,
+      "Recall@3": 42.0,
+      "Recall@5": 52.0
+    }
+  }
+}
